@@ -1,0 +1,12 @@
+/* 
+  CHOOSE ONE:
+  Option 1 (Plain CSS): Comment out the tailwind import below
+  Option 2 (Tailwind CSS): Uncomment the tailwind import below and ensure tailwind.config.js exists
+*/
+
+/* Uncomment for Tailwind CSS support */
+@import "tailwindcss";
+
+
+/* Plain CSS Theme (active by default) */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");

@@ -1,0 +1,17 @@
+.brand-page {
+  padding: 40px 20px;
+}
+
+.brand-page h1 {
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: var(--text-light);
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.models-grid {
+  margin-top: 40px;
+}

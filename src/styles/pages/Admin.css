@@ -1,0 +1,128 @@
+.admin-login {
+  display: flex;
+  align-items: center;   
+  justify-content: center;
+  min-height: 80vh;
+  padding: 20px;
+}
+
+.login-container {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  max-width: 400px;
+  width: 100%;
+}
+
+.login-container h2 {
+  margin-bottom: 30px;
+}
+
+.demo-hint {
+  margin-top: 20px;
+  padding: 12px;
+  background: var(--bg-light);
+  border-radius: 4px;
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+
+.admin-page {
+  padding: 20px;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.admin-form-section {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.form-actions button {
+  flex: 1;
+}
+
+.admin-list-section {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  height: fit-content;
+}
+
+.models-list {
+  margin-top: 20px;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.list-item {
+  padding: 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.list-item h4 {
+  margin: 0 0 5px 0;
+}
+
+.list-item p {
+  margin: 0;
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.list-actions {
+  display: flex;
+  gap: 10px;
+}
+
+@media (max-width: 768px) {
+  .admin-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-list-section {
+    position: static;
+  }
+}
